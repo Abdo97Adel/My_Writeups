@@ -92,6 +92,7 @@ Enter `http://10.114.153.12` when prompted to obtain an interactive pseudo-shell
 ---
 
 ## Post-Exploitation
+<img width="712" height="560" alt="image" src="https://github.com/user-attachments/assets/9c01594a-e5da-4ca3-a778-29e4a3ec0253" />
 
 ### Step 4 — Locate and Read the Flag
 
