@@ -145,6 +145,7 @@ cat /root/root.txt
 | Initial Access | SSH as `holt`, read `user.txt` |
 | Privesc | `sudo -l` → `NOPASSWD: /usr/bin/nano` → GTFOBins shell escape |
 | Root | `cat /root/root.txt` |
+<img width="866" height="597" alt="image" src="https://github.com/user-attachments/assets/65f68333-7f2d-4e5f-9993-2dd87b796a12" />
 
 ---
 
